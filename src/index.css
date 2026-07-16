@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --canvas: 210 33% 98%;
+  --panel: 0 0% 100%;
+  --surface: 213 32% 96%;
+  --ink: 222 47% 11%;
+  --muted: 215 16% 47%;
+  --accent: 24 95% 53%;
+  --success: 160 84% 39%;
+  --danger: 0 84% 60%;
+  --ring: 198 93% 60%;
+}
+
+.dark {
+  color-scheme: dark;
+  --canvas: 222 47% 8%;
+  --panel: 221 39% 11%;
+  --surface: 221 33% 16%;
+  --ink: 210 40% 98%;
+  --muted: 215 20% 68%;
+  --accent: 24 96% 61%;
+  --success: 160 84% 45%;
+  --danger: 0 91% 71%;
+  --ring: 198 93% 60%;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.4) transparent;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans antialiased;
+  background-image: theme("backgroundImage.aurora-light");
+}
+
+.dark body {
+  background-image: theme("backgroundImage.aurora-dark");
+}
+
+a {
+  @apply transition-colors;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[role="button"]:focus-visible {
+  @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-canvas;
+}
+
+.glass-panel {
+  @apply border border-white/40 bg-white/70 shadow-glass backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/40;
+}
+
+.noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 1px 1px, currentColor 1px, transparent 0);
+  background-size: 18px 18px;
+}

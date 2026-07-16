@@ -1,0 +1,1 @@
+import{j as s,b as a}from"./index-DlBHDPta.js";function n({className:e,children:t,...r}){return s.jsx("select",{className:a("h-12 w-full rounded-2xl border border-slate-300/70 bg-white/80 px-4 text-sm text-ink shadow-sm transition dark:border-white/10 dark:bg-slate-950/40",e),...r,children:t})}export{n as S};

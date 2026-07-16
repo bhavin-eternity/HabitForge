@@ -1,0 +1,1 @@
+import{j as r,b as a}from"./index-DlBHDPta.js";function o({className:e,...t}){return r.jsx("textarea",{className:a("min-h-28 w-full rounded-2xl border border-slate-300/70 bg-white/80 px-4 py-3 text-sm text-ink shadow-sm transition placeholder:text-muted dark:border-white/10 dark:bg-slate-950/40",e),...t})}export{o as T};

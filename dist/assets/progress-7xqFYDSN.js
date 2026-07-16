@@ -1,0 +1,1 @@
+import{j as s,b as e}from"./index-DlBHDPta.js";function i({value:t,className:a}){return s.jsx("div",{className:e("h-3 w-full rounded-full bg-white/50 dark:bg-white/10",a),children:s.jsx("div",{className:"h-3 rounded-full bg-accent transition-all",style:{width:`${Math.max(0,Math.min(100,t))}%`}})})}export{i as P};
